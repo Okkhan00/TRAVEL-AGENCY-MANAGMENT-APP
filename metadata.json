@@ -1,0 +1,5 @@
+{
+  "name": "Travel Agency Management System",
+  "description": "A comprehensive Travel Agency Management System with sections for agents, passengers, and admin staff. Features include record management, booking tracking, reporting, and PDF generation.",
+  "requestFramePermissions": []
+}
